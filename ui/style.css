@@ -1,0 +1,20 @@
+/* AI SEO Engine — Panel & Widgets */
+.ai-seo-panel .card, .ai-insights .card {
+  background:#fff; border:1px solid #e5e7eb; border-radius:10px; padding:14px;
+}
+.ai-live-score-pill {
+  display:inline-block; background:#0b1020; color:#aee2ff;
+  border-radius:999px; padding:6px 12px; font-weight:600;
+  box-shadow:0 2px 6px rgba(0,0,0,.12);
+}
+.ai-live-score-warn { background:#5b1a1a; color:#ffe2e2; }
+.ai-seo-panel table.ai, .ai-insights table.ai {
+  width:100%; border-collapse:collapse;
+}
+.ai-seo-panel table.ai th, .ai-insights table.ai th,
+.ai-seo-panel table.ai td, .ai-insights table.ai td {
+  border-bottom:1px solid #eef2f7; padding:8px; text-align:left; font-size:13.5px;
+}
+.ai-seo-panel .pill, .ai-insights .pill {
+  display:inline-block; padding:2px 8px; border-radius:10px; background:#eef2ff; font-size:12px;
+}
